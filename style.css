@@ -1,0 +1,384 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+}
+
+/* UZBEKISTAN FLAG */
+
+.uzb-flag{
+
+    position: fixed;
+
+    top: 0;
+    right: 0;
+
+    width: 70px;
+    height: 100vh;
+
+    z-index: 999;
+
+    background:
+    linear-gradient(
+        to bottom,
+
+        #00a3dd 0%,
+        #00a3dd 32%,
+
+        red 32%,
+        red 34%,
+
+        white 34%,
+        white 66%,
+
+        red 66%,
+        red 68%,
+
+        #1eb53a 68%,
+        #1eb53a 100%
+    );
+
+    box-shadow:
+    -5px 0 15px rgba(0,0,0,0.2);
+}
+
+/* CONTAINER */
+
+.container{
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width: 340px;
+
+    background: #0f2f46;
+
+    color: white;
+
+    padding: 30px 20px;
+
+    position: fixed;
+
+    height: 100vh;
+
+    overflow-y: auto;
+}
+
+/* PROFILE */
+
+.profile{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile img{
+
+    width: 190px;
+    height: 190px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 5px solid #f5c542;
+
+    margin-bottom: 20px;
+}
+
+.profile h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.profile p{
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* MENU */
+
+.menu{
+    list-style: none;
+}
+
+.menu-item{
+
+    padding: 18px 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-size: 20px;
+}
+
+.menu-item i{
+    margin-right: 10px;
+}
+
+.menu-item:hover{
+    background: rgba(255,255,255,0.1);
+}
+
+.menu-item.active{
+    background: #e50914;
+}
+
+/* CONTENT */
+
+.content{
+
+    margin-left: 340px;
+
+    width: calc(100% - 340px);
+
+    padding: 60px;
+}
+
+.section{
+    display: none;
+    animation: fade 0.4s ease;
+}
+
+.active-section{
+    display: block;
+}
+
+.section h2{
+
+    font-size: 55px;
+
+    color: #0f2f46;
+
+    margin-bottom: 30px;
+}
+
+.section p{
+
+    font-size: 22px;
+
+    line-height: 1.8;
+
+    color: #333;
+}
+
+/* CARD */
+
+.card{
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    margin-bottom: 10px;
+    color: #0f2f46;
+}
+
+/* SKILLS */
+
+.skill{
+    margin-bottom: 25px;
+}
+
+.skill span{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.bar{
+
+    width: 100%;
+
+    height: 18px;
+
+    background: #ddd;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.fill{
+    height: 100%;
+}
+
+.html{
+    width: 90%;
+    background: #ff5733;
+}
+
+.css{
+    width: 85%;
+    background: #2965f1;
+}
+
+.js{
+    width: 75%;
+    background: #f7df1e;
+}
+
+.python{
+    width: 70%;
+    background: #306998;
+}
+
+/* LANGUAGES */
+
+.language-box{
+    margin-top: 40px;
+}
+
+.language-box h3{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+/* CONTACT */
+
+.contact-card{
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact-item{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.icon{
+
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+
+    color: white;
+
+    background: #0f2f46;
+}
+
+.email{
+    background: #ff9800;
+}
+
+.telegram{
+    background: #0088cc;
+}
+
+.instagram{
+    background: #d62976;
+}
+
+.contact-item a{
+
+    text-decoration: none;
+
+    color: #0f2f46;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+.contact-item a:hover{
+    color: #0088cc;
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .sidebar{
+
+        width: 100%;
+
+        position: relative;
+
+        height: auto;
+    }
+
+    .content{
+
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 30px;
+    }
+
+    .section h2{
+        font-size: 38px;
+    }
+
+    .section p{
+        font-size: 18px;
+    }
+
+    .uzb-flag{
+        width: 45px;
+    }
+
+}
